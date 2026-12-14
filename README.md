@@ -12,7 +12,7 @@ Use the full name `soulesidibe/tap/loop`. A cask named `loop` exists in Homebrew
 
 The formula installs the release archive for your platform, which carries its own Java runtime. You need no Java installed, and Loop leaves your own `JAVA_HOME` alone.
 
-Homebrew no longer installs on Intel Macs. There, use the one line installer from the [Loop README](https://github.com/soulesidibe/Loop#readme).
+The formula refuses Intel Macs. Homebrew no longer supports them, and the older Homebrew they keep misreads the version of the Intel archive. On an Intel Mac, use the one line installer from the [Loop README](https://github.com/soulesidibe/Loop#readme).
 
 ## Upgrade
 

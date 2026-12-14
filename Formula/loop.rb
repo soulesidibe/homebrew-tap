@@ -12,6 +12,11 @@ class Loop < Formula
   # before JAVA_HOME and the PATH, so the formula needs no Java dependency.
   # .github/scripts/bump.sh rewrites each url and the sha256 line right after it.
   on_macos do
+    # Homebrew no longer supports Intel Macs, and the Homebrew 5 they keep reads the version of
+    # loop-<version>-macos-x64.tar.gz as 64. The Intel url stays so the formula loads there and
+    # this requirement refuses it. Intel Macs use install.sh.
+    depends_on arch: :arm64
+
     on_arm do
       url "https://github.com/soulesidibe/Loop/releases/download/0.5.2/loop-0.5.2-macos-arm64.tar.gz"
       sha256 "de779b5723d55f7dd3776ab16b0813fc02bee48f50e5cf64bb2c7dab0cf3623f"
