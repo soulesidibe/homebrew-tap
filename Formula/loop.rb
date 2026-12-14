@@ -13,23 +13,23 @@ class Loop < Formula
   # .github/scripts/bump.sh rewrites each url and the sha256 line right after it.
   on_macos do
     on_arm do
-      url "https://github.com/soulesidibe/Loop/releases/download/0.5.1/loop-0.5.1-macos-arm64.tar.gz"
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      url "https://github.com/soulesidibe/Loop/releases/download/0.5.2/loop-0.5.2-macos-arm64.tar.gz"
+      sha256 "de779b5723d55f7dd3776ab16b0813fc02bee48f50e5cf64bb2c7dab0cf3623f"
     end
     on_intel do
-      url "https://github.com/soulesidibe/Loop/releases/download/0.5.1/loop-0.5.1-macos-x64.tar.gz"
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      url "https://github.com/soulesidibe/Loop/releases/download/0.5.2/loop-0.5.2-macos-x64.tar.gz"
+      sha256 "77d39e1e7becd96d40c934f7060d68e4a05c06e783e7627c454dc397eb768a69"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/soulesidibe/Loop/releases/download/0.5.1/loop-0.5.1-linux-arm64.tar.gz"
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      url "https://github.com/soulesidibe/Loop/releases/download/0.5.2/loop-0.5.2-linux-arm64.tar.gz"
+      sha256 "ea9bbe4b50ea8811983bff91d8e808555929ed16ca0e9b683bd785ddc5c982d7"
     end
     on_intel do
-      url "https://github.com/soulesidibe/Loop/releases/download/0.5.1/loop-0.5.1-linux-x64.tar.gz"
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      url "https://github.com/soulesidibe/Loop/releases/download/0.5.2/loop-0.5.2-linux-x64.tar.gz"
+      sha256 "8b72570e194a6e21beed8c99984aaf1bf1283734735762728e796070c410388d"
     end
   end
 
