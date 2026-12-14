@@ -1,0 +1,30 @@
+name: bump
+
+# Moves Formula/loop.rb to the latest Loop release, daily and by hand.
+# It commits with this repository's own GITHUB_TOKEN. No token of soulesidibe/Loop writes here.
+on:
+  schedule:
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bump
+  cancel-in-progress: false
+
+jobs:
+  bump:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: true
+      - name: Bump the formula to the latest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: .github/scripts/bump.sh
