@@ -18,23 +18,23 @@ class Loop < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/soulesidibe/Loop/releases/download/0.5.4/loop-0.5.4-macos-arm64.tar.gz"
-      sha256 "e448768a407416a2b759ef2d2f82ce25dc9998ba3c1afc142e3bfb6496247f95"
+      url "https://github.com/soulesidibe/Loop/releases/download/0.5.5/loop-0.5.5-macos-arm64.tar.gz"
+      sha256 "28ba176a1e4f3a2f240646fcdee4fff6094edebf5fed69180c39ccad0f6b763e"
     end
     on_intel do
-      url "https://github.com/soulesidibe/Loop/releases/download/0.5.4/loop-0.5.4-macos-x64.tar.gz"
-      sha256 "e13e8c0145a7b6f7c89939793270544b4cd816dc3949b12db8eb6381d4afe49b"
+      url "https://github.com/soulesidibe/Loop/releases/download/0.5.5/loop-0.5.5-macos-x64.tar.gz"
+      sha256 "e086faf98c28a5456391a1ab743a5d786a4b5285a6d3e488c61c036f5d99d397"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/soulesidibe/Loop/releases/download/0.5.4/loop-0.5.4-linux-arm64.tar.gz"
-      sha256 "94f2ed51f48b4ebc94e7932f45f24844b4330bb1b0e7246268e6a44bd6433190"
+      url "https://github.com/soulesidibe/Loop/releases/download/0.5.5/loop-0.5.5-linux-arm64.tar.gz"
+      sha256 "a74b41746bd5ba3adbfad621c9095e046af977a635b56e4b58ac76575936966a"
     end
     on_intel do
-      url "https://github.com/soulesidibe/Loop/releases/download/0.5.4/loop-0.5.4-linux-x64.tar.gz"
-      sha256 "cef5bcab9217a69d9ed728dd2db19ca240cc9563ced52bd1d2db0415e83dc467"
+      url "https://github.com/soulesidibe/Loop/releases/download/0.5.5/loop-0.5.5-linux-x64.tar.gz"
+      sha256 "b7bb862935b2642981cf9801f96c062dc52108919019eaf4a915f1515ebf6034"
     end
   end
 
