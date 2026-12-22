@@ -1,6 +1,6 @@
 # Homebrew tap for Loop
 
-[Loop](https://github.com/soulesidibe/Loop) is an issue execution harness. It runs one coding agent per issue in its own workspace and delivers the result only when checks it did not write pass.
+[Loop](https://github.com/soulesidibe/Loop) runs one coding agent per issue in its own workspace. Loop verifies the result itself and delivers only what passes.
 
 ## Install
 
