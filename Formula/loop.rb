@@ -1,5 +1,5 @@
 class Loop < Formula
-  desc "Issue execution harness that runs coding agents on tracker issues"
+  desc "Runs coding agents on your issues and verifies the result"
   homepage "https://github.com/soulesidibe/Loop"
   license "Apache-2.0"
 
