@@ -1,7 +1,7 @@
 name: bump
 
-# Moves Formula/loop.rb to the latest Loop release, daily and by hand.
-# It commits with this repository's own GITHUB_TOKEN. No token of soulesidibe/Loop writes here.
+# Moves each formula to the latest release of its project, daily and by hand.
+# It commits with this repository's own GITHUB_TOKEN. No token of another repository writes here.
 on:
   schedule:
     - cron: "23 6 * * *"
@@ -24,7 +24,13 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: true
-      - name: Bump the formula to the latest release
+      - name: Bump the Loop formula to the latest release
         env:
           GH_TOKEN: ${{ github.token }}
         run: .github/scripts/bump.sh
+      # Runs also when the step for Loop failed: one project does not block the other.
+      - name: Bump the yourowneval formula to the latest release
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: .github/scripts/bump-yourowneval.sh
