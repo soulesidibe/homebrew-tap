@@ -1,25 +1,25 @@
 class Yourowneval < Formula
   desc "Shows which rules of your CLAUDE.md were followed in your own Claude Code logs."
   homepage "https://github.com/soulesidibe/yourowneval"
-  version "0.0.1"
+  version "0.0.4"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/soulesidibe/yourowneval/releases/download/v0.0.1/yourowneval-aarch64-apple-darwin.tar.xz"
-      sha256 "926d6b8121c784cf803e29921e5f4cf9a21a673a534d0d4fbf5d37e9c5cd3baa"
+      url "https://github.com/soulesidibe/yourowneval/releases/download/v0.0.4/yourowneval-aarch64-apple-darwin.tar.xz"
+      sha256 "5dc58828774b2d16d74b63b27319a2d4dde7719dc1578e9547f2b7926aebbeaf"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/soulesidibe/yourowneval/releases/download/v0.0.1/yourowneval-x86_64-apple-darwin.tar.xz"
-      sha256 "f7eb1f1237cfcd68553cd1ec37796d115c29c38738a6707cca313f7b1343a385"
+      url "https://github.com/soulesidibe/yourowneval/releases/download/v0.0.4/yourowneval-x86_64-apple-darwin.tar.xz"
+      sha256 "ea201126a037ecf2b6c682ed5a0ac295bc76bba3ab71508931a63f55c1dd5325"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/soulesidibe/yourowneval/releases/download/v0.0.1/yourowneval-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "a2782f65904c88463066978d4c5a601801cc3e83be03a80f3ccae2abf9811c06"
+      url "https://github.com/soulesidibe/yourowneval/releases/download/v0.0.4/yourowneval-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "1e4b7519b40ee43a905def148c6022b433ac3ff9eb3a43944b5a0e804ab6e98d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/soulesidibe/yourowneval/releases/download/v0.0.1/yourowneval-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "11de82a388580eac3e8f8380085dd2840a38b8089abc7acf1f5b3d9dee054893"
+      url "https://github.com/soulesidibe/yourowneval/releases/download/v0.0.4/yourowneval-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "9d8b5cb9df03b2b28440b26419ceee37bed36a1d8ec38274edf4a8c0fb61880a"
     end
   end
   license "Apache-2.0"
